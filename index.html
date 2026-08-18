@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Uptime Pulse — Status monitoring that tells you first</title>
+<meta name="description" content="Uptime and status monitoring for small teams. Know before your customers do." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/board.css">
+<link rel="stylesheet" href="css/features.css">
+<link rel="stylesheet" href="css/story.css">
+<link rel="stylesheet" href="css/cta.css">
+<link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><span class="logo-dot"></span>Uptime Pulse</a>
+    <div class="nav-links-wrap">
+      <nav class="links">
+        <a href="#board">Product</a>
+        <a href="#features">Features</a>
+        <a href="#story">About</a>
+      </nav>
+      <a href="#" class="nav-cta">Sign in</a>
+    </div>
+  </div>
+</header>
+
+
+<main>
+<section class="hero wrap" style="border-top:none;">
+  <span class="eyebrow"><span class="eyebrow-dot"></span>All monitored services operational</span>
+  <h1>Know your service is down <em>before</em> your customers tell you.</h1>
+  <p class="hero-sub">Uptime Pulse checks your endpoints every 30 seconds, pages the right person when something breaks, and gives your customers a status page that isn't three days out of date.</p>
+  <div class="hero-ctas">
+    <a href="#" class="btn-primary">Start monitoring — free</a>
+    <a href="#board" class="btn-ghost">See a live board ↓</a>
+  </div>
+
+  <div class="pulse-strip" aria-hidden="true">
+    <span class="pulse-label">api.yourapp.com</span>
+    <span class="pulse-status">● 41ms</span>
+    <svg viewBox="0 0 700 110" preserveAspectRatio="none">
+      <path class="pulse-path" d="M0,55 L60,55 L75,55 L85,15 L95,95 L105,55 L160,55 L175,55 L185,30 L195,80 L205,55 L700,55 L760,55 L775,55 L785,15 L795,95 L805,55 L860,55 L875,55 L885,30 L895,80 L905,55 L1400,55" />
+    </svg>
+  </div>
+</section>
+
+<section id="board" class="wrap">
+  <div class="section-head">
+    <div class="section-eyebrow">The board</div>
+    <h2>Every service, one glance.</h2>
+    <p class="section-sub">This is a live example board — the kind your team would actually see. Hover a tile for its 24-hour trend.</p>
+  </div>
+
+  <div class="board">
+    <div class="tile">
+      <div class="tile-top">
+        <div><div class="tile-name">api-gateway</div><div class="tile-region">us-east-1</div></div>
+        <div class="status-pill ok"><span class="dot"></span>operational</div>
+      </div>
+      <div class="tile-metric">41<span style="font-size:14px;color:var(--muted);">ms</span></div>
+      <div class="tile-metric-label">avg response, 24h</div>
+      <svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none"><path d="M0,22 L20,20 L40,24 L60,18 L80,21 L100,15 L120,19 L140,17 L160,20 L180,16 L200,18"/></svg>
+    </div>
+    <div class="tile">
+      <div class="tile-top">
+        <div><div class="tile-name">postgres-primary</div><div class="tile-region">us-east-1</div></div>
+        <div class="status-pill ok"><span class="dot"></span>operational</div>
+      </div>
+      <div class="tile-metric">3<span style="font-size:14px;color:var(--muted);">ms</span></div>
+      <div class="tile-metric-label">query latency, 24h</div>
+      <svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none"><path d="M0,24 L20,23 L40,22 L60,24 L80,20 L100,22 L120,21 L140,23 L160,22 L180,21 L200,23"/></svg>
+    </div>
+    <div class="tile warn">
+      <div class="tile-top">
+        <div><div class="tile-name">webhook-worker</div><div class="tile-region">eu-west-1</div></div>
+        <div class="status-pill warn"><span class="dot"></span>degraded</div>
+      </div>
+      <div class="tile-metric">812<span style="font-size:14px;color:var(--muted);">ms</span></div>
+      <div class="tile-metric-label">avg response, 24h</div>
+      <svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none"><path d="M0,20 L20,21 L40,10 L60,26 L80,8 L100,28 L120,12 L140,24 L160,9 L180,25 L200,14"/></svg>
+    </div>
+    <div class="tile">
+      <div class="tile-top">
+        <div><div class="tile-name">cdn-edge</div><div class="tile-region">global</div></div>
+        <div class="status-pill ok"><span class="dot"></span>operational</div>
+      </div>
+      <div class="tile-metric">99.98<span style="font-size:14px;color:var(--muted);">%</span></div>
+      <div class="tile-metric-label">uptime, 30d</div>
+      <svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none"><path d="M0,19 L20,19 L40,19 L60,19 L80,19 L100,19 L120,19 L140,19 L160,19 L180,19 L200,19"/></svg>
+    </div>
+    <div class="tile">
+      <div class="tile-top">
+        <div><div class="tile-name">auth-service</div><div class="tile-region">us-east-1</div></div>
+        <div class="status-pill ok"><span class="dot"></span>operational</div>
+      </div>
+      <div class="tile-metric">67<span style="font-size:14px;color:var(--muted);">ms</span></div>
+      <div class="tile-metric-label">avg response, 24h</div>
+      <svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none"><path d="M0,20 L20,22 L40,19 L60,23 L80,20 L100,21 L120,18 L140,22 L160,19 L180,20 L200,21"/></svg>
+    </div>
+    <div class="tile">
+      <div class="tile-top">
+        <div><div class="tile-name">notification-queue</div><div class="tile-region">us-east-1</div></div>
+        <div class="status-pill ok"><span class="dot"></span>operational</div>
+      </div>
+      <div class="tile-metric">2.1<span style="font-size:14px;color:var(--muted);">k</span></div>
+      <div class="tile-metric-label">jobs processed/min</div>
+      <svg class="spark" viewBox="0 0 200 38" preserveAspectRatio="none"><path d="M0,26 L20,20 L40,24 L60,14 L80,22 L100,12 L120,20 L140,10 L160,18 L180,15 L200,17"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="wrap">
+  <div class="section-head">
+    <div class="section-eyebrow">How it works</div>
+    <h2>Built for the 2am page, not the pitch deck.</h2>
+    <p class="section-sub">Three things it actually does — no dashboard-of-dashboards, no forty integrations you'll never touch.</p>
+  </div>
+  <div class="feature-grid">
+    <div class="feature">
+      <div class="feature-num">01</div>
+      <h3>Checks that catch real failures</h3>
+      <p>HTTP, TCP, and DNS checks every 30 seconds from five regions, so a single flaky network doesn't wake you up for nothing.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-num">02</div>
+      <h3>Alerts that reach the right person</h3>
+      <p>On-call rotation, escalation after five minutes of silence, and a call if Slack doesn't get read. No alert fatigue by design.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-num">03</div>
+      <h3>A status page customers trust</h3>
+      <p>Updates the moment an incident opens, not whenever someone remembers to write a post. Subscribers get it first.</p>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="wrap">
+  <div class="story">
+    <div class="story-visual" aria-hidden="true">
+      <div class="line"><span class="t">03:14:02</span><span class="v ok">checkout-api ok · 38ms</span></div>
+      <div class="line"><span class="t">03:14:32</span><span class="v ok">checkout-api ok · 41ms</span></div>
+      <div class="line"><span class="t">03:15:02</span><span class="v warn">checkout-api timeout</span></div>
+      <div class="line"><span class="t">03:15:04</span><span class="v warn">paging on-call…</span></div>
+      <div class="line"><span class="t">03:15:19</span><span class="v ok">acknowledged</span></div>
+    </div>
+    <div>
+      <div class="section-eyebrow">Why we built this</div>
+      <p>We ran the on-call rotation at our last company with a spreadsheet and a prayer. The outage that finally broke us wasn't the outage itself — it was finding out about it from a customer's tweet, forty minutes after it started.</p>
+      <p class="attribution">— Built by two engineers who got tired of that call.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap final-cta" style="border-top:1px solid var(--line);">
+  <h2>Set up your first check in under two minutes.</h2>
+  <p class="section-sub">No credit card. No sales call. Cancel whenever you want — we'll still tell you if something's down.</p>
+  <a href="#" class="btn-primary">Start monitoring — free</a>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <a href="#" class="logo"><span class="logo-dot"></span>Uptime Pulse</a>
+  <div>© 2026 Uptime Pulse. Status monitoring for small teams.</div>
+</footer>
+
+<div id="egg-toast">🎉 all systems are vibing</div>
+
+
+<script src="js/konami.js"></script>
+<script>
+  // Sections are already in the DOM at load, so init immediately.
+  if (window.initKonami) window.initKonami();
+</script>
+
+</body>
+</html>

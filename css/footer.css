@@ -1,0 +1,20 @@
+footer{
+  border-top:1px solid var(--line);
+  padding:40px 0;
+  display:flex; justify-content:space-between; align-items:center;
+  color:var(--muted); font-size:13px;
+}
+footer .logo{ font-size:15px; }
+
+/* egg toast */
+#egg-toast{
+  position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
+  background:var(--signal); color:var(--ink); font-family:var(--mono); font-size:13px;
+  padding:12px 20px; border-radius:10px; opacity:0; pointer-events:none;
+  transition:opacity .3s ease, transform .3s ease; z-index:100;
+}
+#egg-toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+@media (max-width: 480px){
+  footer{ flex-direction:column; gap:14px; text-align:center; }
+}
